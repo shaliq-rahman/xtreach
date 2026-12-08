@@ -9,7 +9,7 @@ export default function Shell({ bodyClass, home = false, children }) {
     <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="48x48" />
-        <link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml" sizes="any" />
+        <link rel="icon" href="/assets/favicon/favicon.svg?v=3" type="image/svg+xml" sizes="any" />
         <link rel="icon" href="/assets/favicon/f32.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
